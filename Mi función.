@@ -1,0 +1,16 @@
+# Mostrar un texto inicial
+print("¡Hola! ¿Cómo te llamas?")
+
+# Guardar la entrada del jugador en la variable "nombre"
+nombre = input("Escribe tu nombre:")
+
+# Eliminar espacios en blanco si los hay
+nombre = nombre.strip()
+
+# Si no escribe nada, poner un nombre por defecto
+if nombre == "":
+    nombre = "Alex"
+
+
+    # Usar el nombre en el diálogo
+print(f"¡Encantado de conocerte, {nombre}!")
